@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>社群导购助手</title>
+  <meta name="description" content="社群导购助手提供商品优惠信息整理、联盟推广链接生成、发送记录与订单佣金统计等工具服务。">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, "Microsoft YaHei", sans-serif;
+      color: #1f2937;
+      background: #f7f8fb;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #0f172a;
+      color: #fff;
+      padding: 56px 20px 48px;
+    }
+
+    .wrap {
+      width: min(1040px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 15px;
+      color: #bfdbfe;
+      margin-bottom: 18px;
+    }
+
+    .logo {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      display: grid;
+      place-items: center;
+      color: #0f172a;
+      background: #93c5fd;
+      font-weight: 700;
+    }
+
+    h1 {
+      margin: 0 0 14px;
+      font-size: clamp(32px, 6vw, 56px);
+      letter-spacing: 0;
+      line-height: 1.12;
+    }
+
+    .lead {
+      margin: 0;
+      max-width: 760px;
+      color: #dbeafe;
+      font-size: 18px;
+    }
+
+    main {
+      padding: 34px 0 56px;
+    }
+
+    section {
+      margin: 18px 0;
+      padding: 28px;
+      background: #fff;
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 24px;
+      color: #111827;
+    }
+
+    p {
+      margin: 8px 0;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .item {
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+      padding: 16px;
+      background: #fafafa;
+      min-height: 132px;
+    }
+
+    .item strong {
+      display: block;
+      color: #0f172a;
+      margin-bottom: 6px;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin: 10px 0 0;
+    }
+
+    li {
+      margin: 6px 0;
+    }
+
+    .note {
+      color: #4b5563;
+      font-size: 14px;
+    }
+
+    footer {
+      padding: 24px 20px;
+      color: #6b7280;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    @media (max-width: 760px) {
+      header {
+        padding-top: 40px;
+      }
+
+      section {
+        padding: 20px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="brand"><span class="logo">导</span><span>社群导购助手</span></div>
+      <h1>商品优惠信息整理与社群导购工具</h1>
+      <p class="lead">面向自有导购社群，提供商品链接识别、优惠信息整理、联盟推广链接生成、发送记录和佣金订单统计等辅助能力，帮助用户更清晰地获取商品优惠信息。</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <h2>服务说明</h2>
+      <p>社群导购助手用于整理公开商品优惠信息，并将商品链接转换为对应联盟平台允许的推广链接。用户可自愿点击链接进入电商平台查看商品详情并完成下单。</p>
+      <p>系统仅用于商品信息管理、推广链接生成、发送记录留存和佣金订单统计，不提供刷量、虚假交易、恶意跳转或垃圾群发服务。</p>
+    </section>
+
+    <section>
+      <h2>主要功能</h2>
+      <div class="grid">
+        <div class="item">
+          <strong>商品链接识别</strong>
+          <span>识别淘宝、京东、拼多多等商品链接，并过滤无商业价值的图片、视频、登录页和无效链接。</span>
+        </div>
+        <div class="item">
+          <strong>推广链接生成</strong>
+          <span>在获得平台授权和接口权限后，调用联盟接口生成合规的推广链接。</span>
+        </div>
+        <div class="item">
+          <strong>记录与统计</strong>
+          <span>记录链接处理结果、发送状态、失败原因和订单佣金状态，便于后续核对。</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>使用场景</h2>
+      <ul>
+        <li>自有 QQ 群、微信群或其他社群内的优惠商品信息整理。</li>
+        <li>商品链接转为联盟推广链接后的分享记录管理。</li>
+        <li>订单佣金、转化状态和失败任务的后台查看。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>合规声明</h2>
+      <ul>
+        <li>不冒充任何电商平台官方服务。</li>
+        <li>不采集用户隐私数据，不诱导虚假交易。</li>
+        <li>不进行恶意刷量、接口滥用或垃圾群发。</li>
+        <li>推广活动和佣金结算以各联盟平台最终规则为准。</li>
+      </ul>
+      <p class="note">如需联系运营方，请通过社群公告或服务后台中展示的联系方式沟通。</p>
+    </section>
+  </main>
+
+  <footer>
+    社群导购助手 · 商品优惠信息整理与联盟推广辅助工具
+  </footer>
+</body>
+</html>
